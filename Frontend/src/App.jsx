@@ -10,6 +10,8 @@ import SellerDashboard from './pages/SellerDashboard'
 import BuyerDashboard from './pages/BuyerDashboard'
 import AddFoodItem from './pages/AddFoodItem'
 import Marketplace from './pages/Marketplace'
+import BecomeSeller from './pages/BecomeSeller'
+import SellerAccount from "./pages/SellerAccount";
 
 function App() {
   return (
@@ -26,6 +28,9 @@ function App() {
             <Route path="/buyer-dashboard" element={<BuyerDashboard />} />
             <Route path="/add-food-item" element={<AddFoodItem />} />
             <Route path="/marketplace" element={<Marketplace />} />
+            <Route path="/become-seller" element={<BecomeSeller />} />
+            <Route path="/seller-account" element={<SellerAccount />} />
+             
           </Routes>
           <Footer />
         </div>

@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
 
-
 const Navbar = () => {
   const { user, isAuthenticated, logout, isSeller, isBuyer } = useAuth()
 
@@ -11,7 +10,7 @@ const Navbar = () => {
   }
 
   return (
-    <nav className="bg-black py-4 fixed top-0 left-0 right-0 z-50 shadow-lg">
+    <nav className="bg-black  py-4 fixed top-0 left-0 right-0 z-50 shadow-lg">
       <div className="max-w-7xl mx-auto px-8 flex items-center justify-between">
         {/* Logo Section */}
         <div className="flex items-center gap-4">
@@ -84,8 +83,13 @@ const Navbar = () => {
               </div>
             </div>
           ) : (
-            <Link to="/login" className="bg-transparent border-2 border-gold text-gold px-4 py-2 font-bold text-sm tracking-wide transition-all duration-300 rounded hover:bg-gold hover:text-black hover:shadow-lg hover:-translate-y-0.5">
+            <Link to="/login" className="bg-transparent border-2 border-gold text-gold px-4 py-2 mr-9 font-bold text-sm tracking-wide transition-all duration-300 rounded hover:bg-gold hover:text-black hover:shadow-lg hover:-translate-y-0.5">
               LOGIN
+            </Link> 
+          )}
+          {!isSeller() && (
+            <Link to="/become-seller" className="bg-transparent border-2 border-gold text-gold px-4 py-2 font-bold text-sm tracking-wide transition-all duration-300 rounded hover:bg-gold hover:text-black hover:shadow-lg hover:-translate-y-0.5">
+              BECOME A SELLER
             </Link>
           )}
         </div>
